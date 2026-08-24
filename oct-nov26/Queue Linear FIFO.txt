@@ -1,0 +1,32 @@
+LINEAR QUEUE CODE WITH OPTION TO RESET POINTERS BACK IF QUEUE IS EMPTY
+
+
+queuedata=[""] * 5
+Headpointer = -1
+TailPointer = -1
+
+def Enqueue(value):
+    global Headpointer,TailPointer
+
+    if TailPointer == 4:
+        print("Queue is full")
+    else:
+        Headpointer == 0
+        TailPointer = TailPointer + 1
+        queuedata[TailPointer]= value
+        print(value)
+
+
+def Dequeue():
+    global Headpointer,TailPointer
+
+    if Headpointer == -1 or Headpointer > TailPointer :
+        print("Queue is empty")
+    else:
+        item=(queuedata[Headpointer])
+	print(item)
+        Headpointer = Headpointer + 1
+
+    if Headpointer > TailPointer :
+        Headpointer == -1
+        TailPointer == -1

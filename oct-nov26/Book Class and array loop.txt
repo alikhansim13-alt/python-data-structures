@@ -1,0 +1,21 @@
+class Book :
+    # PUBLIC ISBN : INTEGER
+    # PUBLIC BookName : STRING
+    # PUBLIC AuthorName : STRING
+
+    def __init__(self,ISBNP,BookNameP,AuthorNameP):
+        self.ISBN = ISBNP
+        self.BookName = BookNameP
+        self.AuthorName = AuthorNameP
+
+Managers=[None]*5
+
+for i in range(0,5):
+    isbn_input =int(input("Enter ISBN Number :"))
+    BookName_input= input("Enter BookName : ")
+    AuthorName_input=input("Enter AuthorName : ")
+
+    Managers[i]=Book(isbn_input,BookName_input,AuthorName_input)
+
+for i in range(0, 5):
+    print(Managers[i].ISBN, Managers[i].BookName, Managers[i].AuthorName)

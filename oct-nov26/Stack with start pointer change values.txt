@@ -1,0 +1,56 @@
+START POINTER = -1
+
+stack=[""] * 5
+stackpointer = -1
+
+def Push(value):
+    global stack
+    global stackpointer
+    if stackpointer >= 4 :
+        print("Stack is full")
+    else:
+        stackpointer +=1
+        stack[stackpointer]= value
+
+def Pop():
+    global stack
+    global stackpointer
+    if stackpointer == -1 :
+        print(" stack is empty")
+    else:
+        print(stack[stackpointer])
+        stackpointer -=1
+
+
+
+
+
+START POINTER = 0
+
+stack=[""] * 5
+stackpointer = 0
+
+def Push(value):
+    global stack
+    global stackpointer
+    if stackpointer > 4 :
+        print("Stack is full")
+    else:
+        stack[stackpointer]= value
+	stackpointer +=1
+
+def Pop():
+    global stack
+    global stackpointer
+    if stackpointer == 0 :
+        print(" stack is empty")
+    else:
+        stackpointer -=1
+	print(stack[stackpointer])
+
+
+
+
+
+
+
