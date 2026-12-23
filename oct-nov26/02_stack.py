@@ -29,6 +29,8 @@
 # Push : increment then write value
 # Pop : read value then decrement
 
+# alternative method to write lifo code there is no fifo in stack it is in queue
+
 # QUESTION OF THE DAY
 # 10 integer elements
 # 1D array
@@ -67,7 +69,7 @@ def Push(value):
 
 for x in range(0,11):
     value = int(input("Enter the number:  "))
-    temp = Push(value)
+    temp = Push(value)                              # Calling push
     if temp == True:
         print(" Successfully added")
     else:
@@ -84,4 +86,12 @@ def Pop():
         return -1
     else:
         StackPointer= StackPointer - 1
-        return StackData[StackPointer]
+        item = StackData[StackPointer]
+        return item
+
+item = Pop()
+while item != -1:
+    print(item)                             # Calling pop
+    item = Pop()
+
+print("Stack is empty ")
